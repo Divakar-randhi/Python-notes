@@ -313,3 +313,15 @@ print(math.sqrt(16))
 # print(math.sqrt("16")) # type error
 # print(math.sqrt(16, 2)) # too many arguments
 # print(math.sqrt()) # not enough arguments
+
+# search a number given list of numbers
+
+def search(numbers, target):
+    for i in numbers:
+        if i == target:
+            return True
+    return False
+
+numbers = [1, 2, 3, 4, 5]
+target = 3
+print(search(numbers, target))
